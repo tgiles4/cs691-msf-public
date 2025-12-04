@@ -1,0 +1,23 @@
+# Training dependencies for train_msf.py
+# Core ML libraries
+torch>=2.0.0
+transformers>=4.30.0
+accelerate>=0.20.0
+
+# LoRA/PEFT for efficient fine-tuning
+peft>=0.5.0
+
+# Dataset handling
+datasets>=2.14.0
+
+# Evaluation and metrics
+evaluate>=0.4.0
+
+# Logging (optional but recommended)
+wandb>=0.15.0
+
+# Data processing
+numpy>=1.24.0
+
+# Mistral models (required for Ministral-3-3B-Instruct-2512 and newer Mistral models)
+mistral-common>=1.8.6

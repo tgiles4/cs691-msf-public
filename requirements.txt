@@ -1,0 +1,14 @@
+# Core dependencies for preprocess_msf_data.py
+tree-sitter>=0.20.0
+tree-sitter-python>=0.20.0
+tree-sitter-java>=0.20.0
+
+# Dataset handling
+datasets>=2.14.0
+
+# Transformers and PyTorch for LLM feedback generation
+torch>=2.0.0
+transformers>=4.30.0
+
+# Data processing
+pandas>=2.0.0
